@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Website</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- bootstrap-Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- google-fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Righteous&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Get in Touch - Form -->
+    <link rel="stylesheet" href="https://unpkg.com/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/bs-brain@2.0.4/utilities/bsb-overlay/bsb-overlay.css">
+    <link rel="stylesheet" href="https://unpkg.com/bs-brain@2.0.4/utilities/background/background.css">
+    <link rel="stylesheet" href="https://unpkg.com/bs-brain@2.0.4/utilities/margin/margin.css">
+    <link rel="stylesheet" href="https://unpkg.com/bs-brain@2.0.4/utilities/padding/padding.css">
+
+    <!-- -----footer-------- -->
+
+    <!-- Style-Sheet -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light pb-3 fixed-top custom-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="images/logo.png" class="img-fluid" alt="ShopEasy logo"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Products">Trends</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#About">
+                            About
+                        </a>
+
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="loginpg.html">LOGIN</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Contact">Contact</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="px-2 search" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn1 px-3 me-2" type="button">Search</button>
+                    <span aria-label="Cart"><i class="bi bi-cart3"></i></span>
+                </form>
+                
+            </div>
+        </div>
+    </nav>
+    <!-- ----------------------MAIN---------------- -->
+
+    <section class="main">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6">
+                    <button class="mbtn1 mt-4" type="button" onclick="location.href='#Products'">SHOP NOW</button>
+                    <button class="mbtn2" type="button" onclick="location.href='#NewArrival'">EXPLORE COLLECTION</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------------ AboutUs--------------- -->
+
+    <section class="about" >
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5">
+
+                    <h1>WE'RE MORE THAN</h1>
+                    <h1>JUST FASHION</h1>
+                    <p>At ShopEasy, we believe style is a way to express who you are.</p>
+                    <p>Our mission is to bring you a premium quality clothing that</p>
+                    <p>combines comfort, style and affordability.</p>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="about2">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5">
+                    <img src="images/about2.png" class="img-fluid about-img">
+                </div>
+
+                <div class="col-lg-7">
+                    <h3><u style="color: navy;">OUR</u> STORY</h3>
+                    <h2 style="color: navy;">BUILT ON PASSION.</h2>
+                    <h2 style="color: burlywood;">FOCUSED ON YOU.</h2>
+                    <p>ShopEasy born out of simple idea -to make fashion accessible to everyone without compromising
+                        quality. From timeless basics to trendy pieces, we carefully curate every item to help you look
+                        and feel your best every day.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------------Welcome---------- -->
+
+    <section class="welcome text-center pb-3" id="About">
+        <div class="container py-2">
+            <div class="row py-5 text-white">
+                <div class="col-lg-12 m-auto">
+                    <p>Shop Smart, Dress Better</p>
+                    <h1>Welcome to ShopEase</h1>
+                    <div class="line2 my-4"></div>
+                    <p style="color: grey;">Explore premium quality clothing, trendy collections,
+                        and unbeatable comfort for every occasion.
+                    </p>
+
+                    <div class="cards-container py-3">
+                        <div class="card" style="width: 18rem;">
+                            <img src="images/card2.png " class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <p class="card-text text-dark">Explore fresh arrivals and trending collections inspired
+                                    by modern fashion. Find styles that keep you confident every day.</p>
+                            </div>
+                        </div>
+                        <div class="card " style="width: 18rem;">
+                            <img src="images/card1.png" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <p class="card-text text-dark">Every product is carefully crafted using premium
+                                    materials to ensure exceptional comfort, durability, and style for everyday wear.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="card" style="width: 18rem;">
+                            <img src="images/card3.png" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <p class="card-text text-dark">From checkout to your doorstep, we ensure fast, reliable,
+                                    and hassle-free delivery for a seamless shopping experience.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- -------------Products-------------- -->
+
+    <section class="product bg-light" id="Products">
+        <div class="container ">
+            <div class="row py-5 text-center">
+                <div class="col-lg-6 m-auto">
+                    <p class="m-0">ShopEase Collection </p>
+                    <h1>Trending Products</h1>
+                    <div class="line2 my-4"></div>
+                    <p>Discover premium fashion essentials carefully selected
+                        to bring comfort, style, and quality to your everyday life.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row py-4 g-5">
+                <div class="col-lg-4">
+                    <div class="card p-2">
+                        <div class="card-body">
+                            <div class="star">
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                            </div>
+                            <img src="images/1(2).png" class="img-fluid pb-3" alt="">
+                            <h4 class="head1">Men</h4>
+                            <p class="sub1">Red T-Shirt</p>
+                            <h4 class="head1">₹1999.00</h4>
+                            <button class="btnc my-4 add-to-cart">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card p-2">
+                        <div class="card-body">
+                            <div class="star">
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star"></i></span>
+                            </div>
+                            <img src="images/3.png" class="img-fluid pb-3" alt="">
+                            <h4 class="head1">Men</h4>
+                            <p class="sub1">Navy Blue Shirt</p>
+                            <h4 class="head1">₹4999.00</h4>
+                            <button class="btnc my-4 add-to-cart">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card p-2">
+                        <div class="card-body">
+                            <div class="star">
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                            </div>
+                            <img src="images/4.png" class="img-fluid pb-3" alt="">
+                            <h4 class="head1">Women</h4>
+                            <p class="sub1">Long Dress</p>
+                            <h4 class="head1">₹3999.00</h4>
+                            <button class="btnc my-4 add-to-cart">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card p-2">
+                        <div class="card-body">
+                            <div class="star">
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                            </div>
+                            <img src="images/5.png" class="img-fluid pb-3" alt="">
+                            <h4 class="head1">Men</h4>
+                            <p class="sub1">Grey T-Shirt</p>
+                            <h4 class="head1">₹299.00</h4>
+                            <button class="btnc my-4 add-to-cart">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card p-2">
+                        <div class="card-body">
+                            <div class="star">
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star"></i></span>
+                            </div>
+                            <img src="images/7.png" class="img-fluid pb-3" alt="">
+                            <h4 class="head1">Women</h4>
+                            <p class="sub1">Grey T-Shirt</p>
+                            <h4 class="head1">₹699.00</h4>
+                            <button class="btnc my-4 add-to-cart">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card p-2">
+                        <div class="card-body">
+                            <div class="star">
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                            </div>
+                            <img src="images/5.png" class="img-fluid pb-3" alt="">
+                            <h4 class="head1">Men</h4>
+                            <p class="sub1">Red Shirt</p>
+                            <h4 class="head1">₹5000.00</h4>
+                            <button class="btnc my-4 add-to-cart">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-lg-4">
+                    <div class="card p-2">
+                        <div class="card-body">
+                            <div class="star">
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star"></i></span>
+                                <span><i class="bi bi-star"></i></span>
+                            </div>
+                            <img src="images/7.png" class="img-fluid pb-3" alt="">
+                            <h4 class="head1">Women</h4>
+                            <p class="sub1">Long Dress</p>
+                            <h4 class="head1">₹3999.00</h4>
+                            <button class="btnc my-4 add-to-cart">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card p-2">
+                        <div class="card-body">
+                            <div class="star">
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star"></i></span>
+                            </div>
+                            <img src="images/1(2).png" class="img-fluid pb-3" alt="">
+                            <h4 class="head1">Men</h4>
+                            <p class="sub1">Grey T-Shirt</p>
+                            <h4 class="head1">₹299.00</h4>
+                            <button class="btnc my-4 add-to-cart">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card p-2">
+                        <div class="card-body">
+                            <div class="star">
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star"></i></span>
+                            </div>
+                            <img src="images/4.png" class="img-fluid pb-3" alt="">
+                            <h4 class="head1">Women</h4>
+                            <p class="sub1">Grey T-Shirt</p>
+                            <h4 class="head1">₹699.00</h4>
+                            <button class="btnc my-4 add-to-cart">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card p-2">
+                        <div class="card-body">
+                            <div class="star">
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star"></i></span>
+                            </div>
+                            <img src="images/3.png" class="img-fluid pb-3" alt="">
+                            <h4 class="head1">Men</h4>
+                            <p class="sub1">Red Shirt</p>
+                            <h4 class="head1">₹5000.00</h4>
+                            <button class="btnc my-4 add-to-cart">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card p-2">
+                        <div class="card-body">
+                            <div class="star">
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                            </div>
+                            <img src="images/4.png" class="img-fluid pb-3" alt="">
+                            <h4 class="head1">Women</h4>
+                            <p class="sub1">Grey T-Shirt</p>
+                            <h4 class="head1">₹699.00</h4>
+                            <button class="btnc my-4 add-to-cart">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card p-2">
+                        <div class="card-body">
+                            <div class="star">
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star-fill"></i></span>
+                                <span><i class="bi bi-star"></i></span>
+                                <span><i class="bi bi-star"></i></span>
+                            </div>
+                            <img src="images/1.png" class="img-fluid pb-3" alt="">
+                            <h4 class="head1">Men</h4>
+                            <p class="sub1">Red Shirt</p>
+                            <h4 class="head1">₹5000.00</h4>
+                            <button class="btnc my-4 add-to-cart">ADD TO CART</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="row text-center py-5">
+                <div class="col-lg-6 m-auto">
+                    <button class="mbtn1" type="button" onclick="location.href='#team'">Read More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ----------Discount----------- -->
+    <div class="discount" py-5>
+        <div class="container" py-5>
+            <div class="row">
+                <div class="col-lg-10 m-auto text-center">
+                    <h1 style="color: white;"><span class="head1" style="color: navy;"><i class="bi bi-cash-coin">
+                                Discount Coupon for -20%</i></span> :Shop10</h1>
+                </div>
+                <div class="col-lg-2 m-auto">
+                    <button class="dbtn" type="button">More Offer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ---------------Store---------------- -->
+    <section class="store py-2 bg-light text-center">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-lg-6 m-auto">
+                    <p class="mb-2">
+                        ShopEase Collection
+                    </p>
+                    <h1>
+                        Trending Products
+                    </h1>
+                    <div class="line2 my-4"></div>
+                    <p>Discover premium fashion essentials carefully selected
+                        to bring comfort, style, and quality to your everyday life.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-3 mt-2">
+                    <div class="card py-3">
+                        <div class="card-body">
+                            <span><i class="bi bi-truck"></i></span>
+                            <h5 class="head1 py-3">Free Shipping</h5>
+                            <p class="sub1">With ₹99 or more Orders. Go to Oars Store</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 mt-2">
+                    <div class="card py-3">
+                        <div class="card-body">
+                            <span><i class="bi bi-patch-check-fill"></i></span>
+                            <h5 class="head1 py-3">Original Certified</h5>
+                            <p class="sub1">Guaranteed authentic products with premium quality.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 mt-2">
+                    <div class="card py-3">
+                        <div class="card-body">
+                            <span><i class="bi bi-wallet2"></i></span>
+                            <h5 class="head1 py-3">Secure Payment</h5>
+                            <p class="sub1">Safe and secure payments for worry-free shopping.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 mt-2">
+                    <div class="card py-3">
+                        <div class="card-body">
+                            <span><i class="bi bi-person-heart"></i></span>
+                            <h5 class="head1 py-3">Friendly Support</h5>
+                            <p class="sub1">Quick assistance whenever you need help.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --------Seller------- -->
+
+    <section class="seller bg-light py-5 text-center" id="NewArrival">
+        <div class="container py-5">
+
+            <div class="row">
+                <div class="col-lg-6 ">
+                    <h1 class="py-5">New Arrival</h1>
+                </div>
+            </div>
+
+            <div class="row g-5 pb-5">
+                <div class="col-lg-6 ">
+
+                    <div class="card p-3">
+                        <div class="row align-items-center">
+
+                            <div class="col-lg-6">
+                                <img src="images/c_formal_gray_shirt.png" class="img-fluid" alt="">
+                            </div>
+
+                            <div class="col-lg-6 text-start">
+                                <div class="star mb-2">
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                </div>
+
+                                <h5 class="head1">Women</h5>
+                                <p class="sub1">Grey Top</p>
+                                <h5 class="head1">₹499</h5>
+
+                                <button class="btnc mt-3 add-to-cart">
+                                    ADD TO CART
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6 ">
+
+                    <div class="card p-3">
+                        <div class="row align-items-center">
+
+                            <div class="col-lg-6">
+                                <img src="images/special_product_2.jpg" class="img-fluid" alt="">
+                            </div>
+
+                            <div class="col-lg-6 text-start">
+                                <div class="star mb-2">
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                </div>
+
+                                <h5 class="head1">Women</h5>
+                                <p class="sub1">Red Kurti</p>
+                                <h5 class="head1">₹499</h5>
+
+                                <button class="btnc mt-3 add-to-cart">
+                                    ADD TO CART
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6 ">
+
+                    <div class="card p-3">
+                        <div class="row align-items-center">
+
+                            <div class="col-lg-6">
+                                <img src="images/special_product_3.jpg" class="img-fluid" alt="">
+                            </div>
+
+                            <div class="col-lg-6 text-start">
+                                <div class="star mb-2">
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star"></i></span>
+                                </div>
+
+                                <h5 class="head1">Women</h5>
+                                <p class="sub1">Blue Jacket</p>
+                                <h5 class="head1">₹499</h5>
+
+                                <button class="btnc mt-3 add-to-cart">
+                                    ADD TO CART
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6 ">
+
+                    <div class="card p-3">
+                        <div class="row align-items-center">
+
+                            <div class="col-lg-6">
+                                <img src="images/product-12.jpg" class="img-fluid" alt="">
+                            </div>
+
+                            <div class="col-lg-6 text-start">
+                                <div class="star mb-2">
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                </div>
+
+                                <h5 class="head1">Men</h5>
+                                <p class="sub1">Black Trouser</p>
+                                <h5 class="head1">₹499</h5>
+
+                                <button class="btnc mt-3 add-to-cart">
+                                    ADD TO CART
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6 ">
+
+                    <div class="card p-3">
+                        <div class="row align-items-center">
+
+                            <div class="col-lg-6">
+                                <img src="images/product-4.jpg" class="img-fluid" alt="">
+                            </div>
+
+                            <div class="col-lg-6 text-start">
+                                <div class="star mb-2">
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star"></i></span>
+                                </div>
+
+                                <h5 class="head1">Men</h5>
+                                <p class="sub1">Blue T-Shirt</p>
+                                <h5 class="head1">₹499</h5>
+
+                                <button class="btnc mt-3 add-to-cart">
+                                    ADD TO CART
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6 ">
+                    <div class="card p-3">
+                        <div class="row align-items-center">
+
+                            <div class="col-lg-6">
+                                <img src="images/product-3.jpg" class="img-fluid" alt="">
+                            </div>
+
+                            <div class="col-lg-6 text-start">
+                                <div class="star mb-2">
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                </div>
+
+                                <h5 class="head1">Men</h5>
+                                <p class="sub1">Grey Trouser</p>
+                                <h5 class="head1">₹499</h5>
+
+                                <button class="btnc mt-3 add-to-cart">
+                                    ADD TO CART
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6 ">
+                    <div class="card p-3">
+                        <div class="row align-items-center">
+
+                            <div class="col-lg-6">
+                                <img src="images/best_selling_1.jpg" class="img-fluid" alt="">
+                            </div>
+
+                            <div class="col-lg-6 text-start">
+                                <div class="star mb-2">
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                </div>
+
+                                <h5 class="head1">Men</h5>
+                                <p class="sub1">Coat</p>
+                                <h5 class="head1">₹499</h5>
+
+                                <button class="btnc mt-3 add-to-cart">
+                                    ADD TO CART
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+                
+                <div class="col-lg-6 ">
+                    <div class="card p-3">
+                        <div class="row align-items-center">
+
+                            <div class="col-lg-6">
+                                <img src="images/best_selling_2.jpg" class="img-fluid" alt="">
+                            </div>
+
+                            <div class="col-lg-6 text-start">
+                                <div class="star mb-2">
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                    <span><i class="bi bi-star-fill"></i></span>
+                                </div>
+
+                                <h5 class="head1">Men</h5>
+                                <p class="sub1">Black-Grey jacket</p>
+                                <h5 class="head1">₹499</h5>
+
+                                <button class="btnc mt-3 add-to-cart">
+                                    ADD TO CART
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ---------Customers--------- -->
+    <section class="customer bg-light text-center py-5" id="team">
+        <div class="container ">
+            <div class="row">
+                <h3 class="head1" style="padding-top: 30px;">OUR TEAM</h3>
+                <div class="col-lg-4"> <img src="images/user-1.png"
+                        style="width: 140px; height: 140px; border-radius: 50%;" alt="">
+
+                    <h2 class="fw-normal">Heading</h2>
+                    <p>Some representative placeholder content for the three columns of text below the carousel. This is
+                        the first column.</p>
+                    <p><a class="btn btn-secondary" href="#">View details »</a></p>
+                </div><!-- /.col-lg-4 -->
+                <div class="col-lg-4"> <img src="images/user-2.png"
+                        style="width: 140px; height: 140px; border-radius: 50%;" alt="">
+
+                    <h2 class="fw-normal">Heading</h2>
+                    <p>Another exciting bit of representative placeholder content. This time, we've moved on to the
+                        second column.</p>
+                    <p><a class="btn btn-secondary" href="#">View details »</a></p>
+                </div><!-- /.col-lg-4 -->
+                <div class="col-lg-4"> <img src="images/user-3.png"
+                        style="width: 140px; height: 140px; border-radius: 50%;" alt="">
+
+                    <h2 class="fw-normal">Heading</h2>
+                    <p>And lastly this, the third column of representative placeholder content.</p>
+                    <p><a class="btn btn-secondary" href="#">View details »</a></p>
+                </div><!-- /.col-lg-4 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ---------Contact------- -->
+    <!-- Contact 6 - Bootstrap Brain Component -->
+
+    <section class="py-3 py-md-5 py-xl-8 " id="Contact">
+        <div class="container">
+            <div class="row justify-content-md-center">
+                <div class="col-12 col-md-10 col-lg-8 col-xl-7 col-xxl-6">
+                    <h2 class="mb-4 display-5 text-center">Need Help</h2>
+                    <p class="text-secondary mb-5 text-center lead fs-4">Our team is available to provide prompt and
+                        helpful responses to all inquiries. You can reach us via phone, email, or by filling out the
+                        contact form below.</p>
+                    <hr class="w-50 mx-auto mb-5 mb-xl-9 border-dark-subtle">
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card border border-dark rounded shadow-sm overflow-hidden">
+                        <div class="card-body p-0">
+                            <div class="row gy-3 gy-md-4 gy-lg-0">
+
+                                <div class="col-12 col-lg-6 bsb-overlay background-position-center background-size-cover"
+                                    style="--bsb-overlay-opacity: 0.7; background-image: url('images/about1.png'); ">
+                                    
+                                    <div class="row align-items-lg-center justify-content-center h-100">
+                                        <div class="col-11 col-xl-10">
+                                            <div class="contact-info-wrapper py-4 py-xl-5">
+                                                <h2 class="h1 mb-3 text-light">Get in touch</h2>
+                                                <p class="lead fs-4 text-light opacity-75 mb-4 mb-xxl-5">We're always on
+                                                    the lookout to work with new clients. If you're interested in
+                                                    working with us, please get in touch in one of the following ways.
+                                                </p>
+                                                <div class="d-flex mb-4 mb-xxl-5">
+                                                    <div class="me-4 text-primary">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                                            fill="currentColor" class="bi bi-geo" viewBox="0 0 16 16">
+                                                            <path fill-rule="evenodd"
+                                                                d="M8 1a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM4 4a4 4 0 1 1 4.5 3.969V13.5a.5.5 0 0 1-1 0V7.97A4 4 0 0 1 4 3.999zm2.493 8.574a.5.5 0 0 1-.411.575c-.712.118-1.28.295-1.655.493a1.319 1.319 0 0 0-.37.265.301.301 0 0 0-.057.09V14l.002.008a.147.147 0 0 0 .016.033.617.617 0 0 0 .145.15c.165.13.435.27.813.395.751.25 1.82.414 3.024.414s2.273-.163 3.024-.414c.378-.126.648-.265.813-.395a.619.619 0 0 0 .146-.15.148.148 0 0 0 .015-.033L12 14v-.004a.301.301 0 0 0-.057-.09 1.318 1.318 0 0 0-.37-.264c-.376-.198-.943-.375-1.655-.493a.5.5 0 1 1 .164-.986c.77.127 1.452.328 1.957.594C12.5 13 13 13.4 13 14c0 .426-.26.752-.544.977-.29.228-.68.413-1.116.558-.878.293-2.059.465-3.34.465-1.281 0-2.462-.172-3.34-.465-.436-.145-.826-.33-1.116-.558C3.26 14.752 3 14.426 3 14c0-.599.5-1 .961-1.243.505-.266 1.187-.467 1.957-.594a.5.5 0 0 1 .575.411z" />
+                                                        </svg>
+                                                    </div>
+                                                    <div>
+                                                        <h4 class="mb-3 text-light">Address</h4>
+                                                        <address class="mb-0 text-light opacity-75">8014 Edith Blvd NE,
+                                                            Albuquerque, New York, United States</address>
+                                                    </div>
+                                                </div>
+                                                <div class="row mb-4 mb-xxl-5">
+                                                    <div class="col-12 col-xxl-6">
+                                                        <div class="d-flex mb-4 mb-xxl-0">
+                                                            <div class="me-4 text-primary">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="32"
+                                                                    height="32" fill="currentColor"
+                                                                    class="bi bi-telephone-outbound"
+                                                                    viewBox="0 0 16 16">
+                                                                    <path
+                                                                        d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511zM11 .5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V1.707l-4.146 4.147a.5.5 0 0 1-.708-.708L14.293 1H11.5a.5.5 0 0 1-.5-.5z" />
+                                                                </svg>
+                                                            </div>
+                                                            <div>
+                                                                <h4 class="mb-3 text-light">Phone</h4>
+                                                                <p class="mb-0">
+                                                                    <a class="link-light link-opacity-75 link-opacity-100-hover text-decoration-none"
+                                                                        href="tel:+15057922430">(505) 792-2430</a>
+                                                                </p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12 col-xxl-6">
+                                                        <div class="d-flex mb-0">
+                                                            <div class="me-4 text-primary">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="32"
+                                                                    height="32" fill="currentColor"
+                                                                    class="bi bi-envelope-at" viewBox="0 0 16 16">
+                                                                    <path
+                                                                        d="M2 2a2 2 0 0 0-2 2v8.01A2 2 0 0 0 2 14h5.5a.5.5 0 0 0 0-1H2a1 1 0 0 1-.966-.741l5.64-3.471L8 9.583l7-4.2V8.5a.5.5 0 0 0 1 0V4a2 2 0 0 0-2-2H2Zm3.708 6.208L1 11.105V5.383l4.708 2.825ZM1 4.217V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v.217l-7 4.2-7-4.2Z" />
+                                                                    <path
+                                                                        d="M14.247 14.269c1.01 0 1.587-.857 1.587-2.025v-.21C15.834 10.43 14.64 9 12.52 9h-.035C10.42 9 9 10.36 9 12.432v.214C9 14.82 10.438 16 12.358 16h.044c.594 0 1.018-.074 1.237-.175v-.73c-.245.11-.673.18-1.18.18h-.044c-1.334 0-2.571-.788-2.571-2.655v-.157c0-1.657 1.058-2.724 2.64-2.724h.04c1.535 0 2.484 1.05 2.484 2.326v.118c0 .975-.324 1.39-.639 1.39-.232 0-.41-.148-.41-.42v-2.19h-.906v.569h-.03c-.084-.298-.368-.63-.954-.63-.778 0-1.259.555-1.259 1.4v.528c0 .892.49 1.434 1.26 1.434.471 0 .896-.227 1.014-.643h.043c.118.42.617.648 1.12.648Zm-2.453-1.588v-.227c0-.546.227-.791.573-.791.297 0 .572.192.572.708v.367c0 .573-.253.744-.564.744-.354 0-.581-.215-.581-.8Z" />
+                                                                </svg>
+                                                            </div>
+                                                            <div>
+                                                                <h4 class="mb-3 text-light">E-Mail</h4>
+                                                                <p class="mb-0">
+                                                                    <a class="link-light link-opacity-75 link-opacity-100-hover text-decoration-none"
+                                                                        href="mailto:demo@yourdomain.com">demo@yourdomain.com</a>
+                                                                </p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="d-flex">
+                                                    <div class="me-4 text-primary">
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32"
+                                                            fill="currentColor" class="bi bi-alarm" viewBox="0 0 16 16">
+                                                            <path
+                                                                d="M8.5 5.5a.5.5 0 0 0-1 0v3.362l-1.429 2.38a.5.5 0 1 0 .858.515l1.5-2.5A.5.5 0 0 0 8.5 9V5.5z" />
+                                                            <path
+                                                                d="M6.5 0a.5.5 0 0 0 0 1H7v1.07a7.001 7.001 0 0 0-3.273 12.474l-.602.602a.5.5 0 0 0 .707.708l.746-.746A6.97 6.97 0 0 0 8 16a6.97 6.97 0 0 0 3.422-.892l.746.746a.5.5 0 0 0 .707-.708l-.601-.602A7.001 7.001 0 0 0 9 2.07V1h.5a.5.5 0 0 0 0-1h-3zm1.038 3.018a6.093 6.093 0 0 1 .924 0 6 6 0 1 1-.924 0zM0 3.5c0 .753.333 1.429.86 1.887A8.035 8.035 0 0 1 4.387 1.86 2.5 2.5 0 0 0 0 3.5zM13.5 1c-.753 0-1.429.333-1.887.86a8.035 8.035 0 0 1 3.527 3.527A2.5 2.5 0 0 0 13.5 1z" />
+                                                        </svg>
+                                                    </div>
+                                                    <div>
+                                                        <h4 class="mb-3 text-light">Opening Hours</h4>
+                                                        <div class="d-flex mb-1">
+                                                            <p class="text-light fw-bold mb-0 me-5">Mon - Fri</p>
+                                                            <p class="text-light opacity-75 mb-0">9am - 5pm</p>
+                                                        </div>
+                                                        <div class="d-flex">
+                                                            <p class="text-light fw-bold mb-0 me-5">Sat - Sun</p>
+                                                            <p class="text-light opacity-75 mb-0">9am - 2pm</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-lg-6">
+                                    <div class="row align-items-lg-center h-100">
+                                        <div class="col-12">
+                                            <form action="#!">
+                                                <div class="row gy-4 gy-xl-5 p-4 p-xl-5">
+                                                    <div class="col-12">
+                                                        <label for="fullname" class="form-label">Full Name <span
+                                                                class="text-danger">*</span></label>
+                                                        <input type="text" class="form-control" id="fullname"
+                                                            name="fullname" value="" required>
+                                                    </div>
+                                                    <div class="col-12 col-md-6">
+                                                        <label for="email" class="form-label">Email <span
+                                                                class="text-danger">*</span></label>
+                                                        <div class="input-group">
+                                                            <span class="input-group-text">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="16"
+                                                                    height="16" fill="currentColor"
+                                                                    class="bi bi-envelope" viewBox="0 0 16 16">
+                                                                    <path
+                                                                        d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4Zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2Zm13 2.383-4.708 2.825L15 11.105V5.383Zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741ZM1 11.105l4.708-2.897L1 5.383v5.722Z" />
+                                                                </svg>
+                                                            </span>
+                                                            <input type="email" class="form-control" id="email"
+                                                                name="email" value="" required>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12 col-md-6">
+                                                        <label for="phone" class="form-label">Phone Number</label>
+                                                        <div class="input-group">
+                                                            <span class="input-group-text">
+                                                                <svg xmlns="http://www.w3.org/2000/svg" width="16"
+                                                                    height="16" fill="currentColor"
+                                                                    class="bi bi-telephone" viewBox="0 0 16 16">
+                                                                    <path
+                                                                        d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z" />
+                                                                </svg>
+                                                            </span>
+                                                            <input type="tel" class="form-control" id="phone"
+                                                                name="phone" value="">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-12">
+                                                        <label for="subject" class="form-label">Subject <span
+                                                                class="text-danger">*</span></label>
+                                                        <input type="text" class="form-control" id="subject"
+                                                            name="subject" value="" required>
+                                                    </div>
+                                                    <div class="col-12">
+                                                        <label for="message" class="form-label">Message <span
+                                                                class="text-danger">*</span></label>
+                                                        <textarea class="form-control" id="message" name="message"
+                                                            rows="3" required></textarea>
+                                                    </div>
+                                                    <div class="col-12">
+                                                        <div class="d-grid">
+                                                            <button class="btn btn-primary btn-lg" type="submit">Send
+                                                                Message</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ---------Footer---------- -->
+    <section class="footer">
+        <div class="container">
+            <footer class=" text-center text-white">
+                <!-- Grid container -->
+                <div class="container p-4 pb-0">
+                    <!-- Section: Social media -->
+                    <section class="mb-4">
+                        <!-- Facebook -->
+                        <a class="btn btn-primary m-1" style="background-color: #3b5998;" href="#">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+
+                        <!-- Twitter / X -->
+                        <a class="btn btn-primary m-1" style="background-color: #000000;" href="#">
+                            <i class="bi bi-twitter-x"></i>
+                        </a>
+
+                        <!-- Instagram -->
+                        <a class="btn btn-primary m-1"
+                            style="background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);"
+                            href="#">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                        <!-- LinkedIn -->
+                        <a class="btn btn-primary m-1" style="background-color: #0077b5;" href="#">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+
+                        <!-- YouTube -->
+                        <a class="btn btn-primary m-1" style="background-color: #ff0000;" href="#">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+
+                        <!-- GitHub -->
+                        <a class="btn btn-primary m-1" style="background-color: #333333;" href="#">
+                            <i class="bi bi-github"></i>
+                        </a>
+                    </section>
+                    <!-- Section: Social media -->
+                </div>
+                <!-- Grid container -->
+
+                <div class="copyright text-center p-3">
+                    © 2026 Copyright:
+                    <a class="text-white text-decoration-none" href="#">
+                        ShopEase.com
+                    </a>
+                </div>
+            </footer>
+        </div>
+    </section>
+
+
+
+    <!-- ---------Script-Alert----------- -->
+    <script src="index.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
