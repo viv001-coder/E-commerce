@@ -1,0 +1,9 @@
+{
+  "name": "shop-easy-ecommerce",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A responsive ecommerce demo site with a simple local server.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
